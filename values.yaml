@@ -1,0 +1,17 @@
+frontend:
+  replicaCount: 1
+  image:
+    repository: antonioblaise/frontend
+    tag: latest
+
+backend:
+  replicaCount: 2
+  image:
+    repository: antonioblaise/backend
+    tag: latest
+
+mongodb:
+  image:
+    repository: mongo
+    tag: latest
+
