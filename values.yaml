@@ -1,17 +1,34 @@
+backend:
+  replicaCount: 1
+  image:
+    repository: antonioblaise/backend
+    tag: latest
+  service:
+    port: 80
+    targetPort: 8080
+  ingress:
+    enabled: true
+    host: myapp-full.local
+    path: /rest
 frontend:
   replicaCount: 1
   image:
     repository: antonioblaise/frontend
     tag: latest
-
-backend:
-  replicaCount: 2
-  image:
-    repository: antonioblaise/backend
-    tag: latest
-
+  service:
+    port: 80
+    targetPort: 80
+    protocol: tcp
+  ingress:
+    enabled: true
+    host: myapp-full.local
+    path: /
 mongodb:
+  replicaCount: 1
   image:
     repository: mongo
-    tag: latest
-
+    tag: 4.4.24
+  service:
+    port: 27017
+    targetPort: 27017
+    protocol: tcp
