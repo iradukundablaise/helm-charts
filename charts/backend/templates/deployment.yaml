@@ -11,12 +11,11 @@ spec:
   template:
     metadata:
       name: {{ .Values.name }}
-      namespace: {{ .Values.name }}-ns
       labels:
         app: {{ .Values.name }}
     spec:
       containers:
         - name: {{ .Values.name }}
-          image: antonioblaise/{{ .Values.image.repository }}:{{ .Values.image.tag }}
+          image: {{ .Values.image.repository }}:{{ .Values.image.tag }}
           ports:
             - containerPort: {{ .Values.service.targetPort }}

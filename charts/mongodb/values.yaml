@@ -1,1 +1,6 @@
+name: mongodb
 replicaCount: 1
+service:
+  protocol: TCP
+  port: 27017
+  targetPort: 27017

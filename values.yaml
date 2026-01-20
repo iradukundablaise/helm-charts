@@ -18,7 +18,7 @@ frontend:
   service:
     port: 80
     targetPort: 80
-    protocol: tcp
+    protocol: TCP
   ingress:
     enabled: true
     host: myapp-full.local
@@ -31,4 +31,4 @@ mongodb:
   service:
     port: 27017
     targetPort: 27017
-    protocol: tcp
+    protocol: TCP
