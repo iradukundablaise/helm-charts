@@ -1,1 +1,4 @@
+name: backend
 replicaCount: 1
+service:
+  protocol: TCP
